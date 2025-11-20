@@ -19,15 +19,18 @@ django.setup()
 from scraper.models import TelegramAlert,AlertKeyword
 
 
-API_ID = 'Your API ID'
-API_HASH = 'Your API Hash'
+API_ID = '2079026'
+API_HASH = '07f8d28fdcfb8009989ee8a316a1f1af'
 SESSION_NAME = 'anon'
 
 client = TelegramClient(SESSION_NAME, API_ID, API_HASH)
 
 KEYWORDS = [
     "mdma", "lsd", "cocaine", "weed", "ecstasy", "heroin", "cock",'drug',
-    "ketamine", "xanax", "oxycodone", "adderall", "fentanyl", "morphine","maal"
+    "ketamine", "xanax", "oxycodone", "adderall", "fentanyl", "morphine","maal",
+    "Ganja", "Charas", "Chitta", "aza", "Snow", "Plug", "Dope", "Narcotics",
+    "Psychedelics", "Opioids", "Stimulants", "Depressants", "Cannabis", "Trafficking",
+    "Smuggling", "Illicit", "Substance", "Methamphetamine",
 ]
 
 @client.on(events.NewMessage())
